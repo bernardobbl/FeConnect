@@ -20,8 +20,8 @@ Renan Marinho dos Santos · Bernardo Barcellos Leite · Bruno Nathan de Lima Cru
 | 7 | **Persona — Nathan Bruno** | 09 | Vendedor de carros, 19–25, daltônico | [PDF](./personas/Nathan_Bruno.pdf) |
 | 8 | **Mapa de Empatia** | — | Pensa/sente, escuta, vê, fala/faz, dores e ganhos das 2 personas | [PDF](./personas/mapadeEmpatia.pdf) |
 | 9 | **Achados Críticos por Persona** | — | 3 problemas críticos ligados a cada persona, com recomendações | [PDF](./pesquisa/Achados_Criticos_Fe_Connect.pdf) |
-| 10 | **Journey Map** | — | Experiência atual do usuário + pain points + curva emocional | _A adicionar_ |
-| 11 | **Backlog (Épicos, Histórias, Gherkin, RNF)** | 11 | Requisitos UX derivados dos pain points | _A adicionar_ |
+| 10 | **Journey Map** | — | Experiência atual do usuário + pain points + curva emocional | [journey-map.md](./journey-map.md) |
+| 11 | **Backlog (Épicos, Histórias, Gherkin, RNF)** | 11 | Requisitos UX derivados dos pain points | [backlog.md](./backlog.md) |
 
 ## Melhoria implementada a partir da pesquisa
 
