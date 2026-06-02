@@ -16,9 +16,12 @@ Renan Marinho dos Santos · Bernardo Barcellos Leite · Bruno Nathan de Lima Cru
 | 3 | **Avaliação Heurística (Anexo A)** | 07 | 8 problemas avaliados pelas 10 Heurísticas de Nielsen, com severidade | [Abrir documento](https://docs.google.com/document/d/1OP4FQBM30pHHTsql8D_VDrsX-CNMu15wjYPbkcfQAqY/edit?usp=drivesdk) |
 | 4 | **Teste de Usabilidade (Maze)** | — | Teste não moderado da busca por comunidades de fé | [Abrir teste](https://t.maze.co/529151728) |
 | 5 | **Mini-Relatório de Usabilidade** | — | Métricas (sucesso, misclick), achado qualitativo e recomendação de design | [Abrir documento](https://docs.google.com/document/d/1vHM6QGvWqI8-XFzPdme4UAm5MEz18RLqmnpUjSK5xfo/edit?usp=drivesdk) |
-| 6 | **Personas** | 09 | Usuários-tipo do produto | _A adicionar_ |
-| 7 | **Journey Map** | — | Experiência atual do usuário + pain points + curva emocional | _A adicionar_ |
-| 8 | **Backlog (Épicos, Histórias, Gherkin, RNF)** | 11 | Requisitos UX derivados dos pain points | _A adicionar_ |
+| 6 | **Persona — Jhonatas Bernardo** | 09 | Agrônomo, 41–59, baixo letramento digital | [PDF](./personas/Persona_Jhonatas.pdf) |
+| 7 | **Persona — Nathan Bruno** | 09 | Vendedor de carros, 19–25, daltônico | [PDF](./personas/Nathan_Bruno.pdf) |
+| 8 | **Mapa de Empatia** | — | Pensa/sente, escuta, vê, fala/faz, dores e ganhos das 2 personas | [PDF](./personas/mapadeEmpatia.pdf) |
+| 9 | **Achados Críticos por Persona** | — | 3 problemas críticos ligados a cada persona, com recomendações | [PDF](./pesquisa/Achados_Criticos_Fe_Connect.pdf) |
+| 10 | **Journey Map** | — | Experiência atual do usuário + pain points + curva emocional | _A adicionar_ |
+| 11 | **Backlog (Épicos, Histórias, Gherkin, RNF)** | 11 | Requisitos UX derivados dos pain points | _A adicionar_ |
 
 ## Melhoria implementada a partir da pesquisa
 
