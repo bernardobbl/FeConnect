@@ -61,6 +61,17 @@ FeConnect/
 
 Desenvolvido a partir do protótipo no [Figma](https://www.figma.com/proto/UjWu5HqQFZ4TlHjuDSyHFg/Fé-Connect).
 
+## Documentação UX
+
+Os artefatos de pesquisa e design do projeto estão em [`docs/`](./docs/README.md):
+
+- [Protótipo (Figma)](https://www.figma.com/proto/UjWu5HqQFZ4TlHjuDSyHFg/F%C3%A9-Connect?node-id=0-1&t=drUMnhB4sqsJoa0l-1)
+- [User Flow](https://www.figma.com/design/UjWu5HqQFZ4TlHjuDSyHFg/F%C3%A9-Connect?node-id=183-74&t=kva3SD1Yv1YR9HAx-0)
+- [Avaliação Heurística (Anexo A)](https://docs.google.com/document/d/1OP4FQBM30pHHTsql8D_VDrsX-CNMu15wjYPbkcfQAqY/edit?usp=drivesdk)
+- [Teste de Usabilidade (Maze)](https://t.maze.co/529151728)
+- [Mini-Relatório de Usabilidade](https://docs.google.com/document/d/1vHM6QGvWqI8-XFzPdme4UAm5MEz18RLqmnpUjSK5xfo/edit?usp=drivesdk)
+- Personas, Journey Map e Backlog — _a adicionar_
+
 ---
 
 Desenvolvido por Bernardo Barcellos Leite
