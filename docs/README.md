@@ -22,6 +22,7 @@ Renan Marinho dos Santos · Bernardo Barcellos Leite · Bruno Nathan de Lima Cru
 | 9 | **Achados Críticos por Persona** | — | 3 problemas críticos ligados a cada persona, com recomendações | [PDF](./pesquisa/Achados_Criticos_Fe_Connect.pdf) |
 | 10 | **Journey Map** | — | Experiência atual do usuário + pain points + curva emocional | [journey-map.md](./journey-map.md) |
 | 11 | **Backlog (Épicos, Histórias, Gherkin, RNF)** | 11 | Requisitos UX derivados dos pain points | [backlog.md](./backlog.md) |
+| 12 | **Slides da Apresentação** | 12 | Pitch final completo (10 slides), incl. Backlog e Demonstração antes→depois | [PDF](./apresentacao/Fe_Connect_Slides_Final.pdf) |
 
 ## Melhoria implementada a partir da pesquisa
 
