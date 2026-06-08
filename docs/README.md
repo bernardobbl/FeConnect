@@ -11,6 +11,7 @@ Renan Marinho dos Santos · Bernardo Barcellos Leite · Bruno Nathan de Lima Cru
 
 | # | Artefato | Aula | O que é | Link / Status |
 |---|----------|------|---------|---------------|
+| 0 | **Rascunho de Layout (Wireframe)** | — | Wireframe de baixa fidelidade das 5 telas — base do protótipo | [PDF](./wireframes/Rascunho_Layout_Aplicacao.pdf) |
 | 1 | **Protótipo (Figma)** | — | Protótipo de alta fidelidade do app | [Abrir protótipo](https://www.figma.com/proto/UjWu5HqQFZ4TlHjuDSyHFg/F%C3%A9-Connect?node-id=0-1&t=drUMnhB4sqsJoa0l-1) |
 | 2 | **User Flow** | 10 | Fluxo da tarefa mais crítica (telas, decisões, entrada/saída) | [Abrir no Figma](https://www.figma.com/design/UjWu5HqQFZ4TlHjuDSyHFg/F%C3%A9-Connect?node-id=183-74&t=kva3SD1Yv1YR9HAx-0) |
 | 3 | **Avaliação Heurística (Anexo A)** | 07 | 8 problemas avaliados pelas 10 Heurísticas de Nielsen, com severidade | [Abrir documento](https://docs.google.com/document/d/1OP4FQBM30pHHTsql8D_VDrsX-CNMu15wjYPbkcfQAqY/edit?usp=drivesdk) |
